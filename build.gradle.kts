@@ -6,7 +6,7 @@ import org.jlleitschuh.gradle.ktlint.reporter.ReporterType
 val ktlintVersion = "1.8.0"
 val logstashVersion = "9.0"
 val klageAuthVersion = "0.4.0"
-val googleCloudVersion = "8.3.1"
+val googleCloudVersion = "8.3.2"
 val pdfboxVersion = "3.0.8"
 val tikaVersion = "4.2.0"
 val twelveMonkeysVersion = "3.15.3"
@@ -17,13 +17,13 @@ repositories {
 }
 
 plugins {
-    val kotlinVersion = "2.4.21"
+    val kotlinVersion = "2.5.0"
     kotlin("jvm") version kotlinVersion
     kotlin("plugin.spring") version kotlinVersion
     id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
-    id("dev.detekt") version "2.0.0-alpha.6"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
+    id("dev.detekt") version "2.0.0-alpha.7"
     idea
 }
 
