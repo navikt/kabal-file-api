@@ -5,7 +5,7 @@ import org.jlleitschuh.gradle.ktlint.reporter.ReporterType
 
 val ktlintVersion = "1.8.0"
 val logstashVersion = "9.0"
-val klageAuthVersion = "0.4.0"
+val klageAuthVersion = "1.0.5"
 val googleCloudVersion = "9.0.0"
 val pdfboxVersion = "3.0.8"
 val tikaVersion = "4.3.0"
